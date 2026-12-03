@@ -19,7 +19,8 @@ public class CorsConfig {
                 registry.addMapping("/**")
                         .allowedOrigins(
                                 "http://localhost:5173",
-                                "http://localhost:3000"
+                                "http://localhost:3000",
+                                "https://ecommerce-a6u112w1x-kdivya-19s-projects.vercel.app"
                         )
                         .allowedMethods(
                                 "GET",
